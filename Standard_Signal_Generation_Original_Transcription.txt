@@ -1,0 +1,216 @@
+clear all;
+close all;
+clc;
+
+t = -5:5;
+y = [zeros(1,5),ones(1,1),zeros(1,5)];
+subplot(2,1,1); stem(t,y);
+xlabel('No. of samples -->');
+ylabel('Amplitude');
+title('Sequence impulse signal');
+
+% continuous impulse
+t1 = -1:0.01:1;
+y1 = (t1 == 0);
+subplot(2,1,2); plot(t1,y1);
+xlabel('Time -->');
+ylabel('Amplitude -->');
+title('continuous impulse signal');
+
+% Result: Unit impulse signal is generated
+
+
+clear all;
+close all;
+clc;
+
+t = -5:1:5;
+y = [zeros(1,5),ones(1,6)];
+subplot(2,1,1); stem(t,y);
+xlabel('No. of samples -->');
+ylabel('Amplitude');
+title('Sequence unit step signal');
+
+% continuous unit step signal
+t1 = -2:0.01:2;
+y1 = (t1 >= 0);
+subplot(2,1,2); plot(t1,y1);
+xlabel('Time -->');
+ylabel('Amplitude -->');
+title('continuous unit step signal');
+
+% Result: Unit step signal is generated
+
+
+clear all;
+close all;
+clc;
+
+t = 0:0.01:5;
+y = 2*t;
+subplot(2,1,1); plot(t,y);
+xlabel('Time period');
+ylabel('Amplitude');
+title('continuous ramp signal');
+
+% generation of discrete ramp sequence
+t1 = 0:5;
+y1 = 2*t1;
+subplot(2,1,2); stem(t1,y1);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('Discrete ramp sequence');
+
+% Result: Ramp signal, ramp sequence is generated
+
+
+% generation of sin wave
+% continuous sin wave
+clear all;
+close all;
+clc;
+
+t = -5:0.1:5;
+x = sin(t);
+subplot(2,2,1); plot(t,x);
+xlabel('Time period');
+ylabel('Amplitude');
+title('sine wave signal');
+
+% Discrete sin wave
+t1 = -5:5;
+x1 = sin(t1);
+subplot(2,2,2); stem(t1,x1);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('sin wave sequence');
+
+% generation of cosine wave
+t2 = -5:0.1:5;
+x2 = cos(t2);
+subplot(2,2,3); plot(t2,x2);
+xlabel('Time period');
+ylabel('Amplitude');
+title('cosine wave signal');
+
+t3 = -5:5;
+x3 = cos(t3);
+subplot(2,2,4); stem(t3,x3);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('cosine wave sequence');
+
+% Result: Sine, cosines waves are generated
+
+
+% generation of square signal
+clear all;
+close all;
+clc;
+
+t = 0:0.1:4;
+y = square(2*pi*t);
+axis([0 4 -1 1]);
+subplot(2,2,1); plot(t,y);
+xlabel('Time period');
+ylabel('Amplitude');
+title('continuous square wave form');
+
+% generation of rectangle sequence
+t1 = 0:4;
+y1 = square(2*pi*t1);
+axis([0 4 -1 1]);
+subplot(2,2,2); plot(t1,y1);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('square sequence');
+
+% Result: square signal, sequence are generated
+
+
+% Generation of rectangular pulse
+clear all;
+close all;
+clc;
+
+% continuous rectangular signal
+t = -5:0.02:5;
+x = rectpuls(t);
+subplot(5,2,1); plot(t,x);
+xlabel('Time period');
+ylabel('Amplitude');
+title('continuous rectangular pulse');
+
+% Discrete rectangular signal
+t1 = -5:5;
+x1 = rectpuls(t1);
+subplot(5,2,2); plot(t1,x1);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('Discrete rectangular pulse');
+
+% Generation of triangular pulse
+% continuous triangular pulse
+t2 = -5:0.01:5;
+x2 = tripuls(t2);
+subplot(5,2,3); plot(t2,x2);
+xlabel('Time period');
+ylabel('Amplitude');
+title('Triangular pulse signal');
+
+% Discrete triangular pulse
+t3 = -5:5;
+x3 = tripuls(t3);
+subplot(5,2,4); stem(t3,x3);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('Triangular pulse sequence');
+
+% Generation of saw tooth signal
+% continuous sawtooth wave
+t4 = -1:0.01:1;
+x4 = sawtooth(t4);
+subplot(5,2,5); plot(t4,x4);
+xlabel('Time period');
+ylabel('Amplitude');
+title('sawtooth signal');
+
+% Discrete sawtooth wave
+t5 = -5:5;
+x5 = sawtooth(t5);
+subplot(5,2,6); stem(t5,x5);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('sawtooth sequence');
+
+% Generation of sinc signal
+t6 = -5:0.1:5;
+x6 = sinc(t6);
+subplot(5,2,9); plot(t6,x6);
+xlabel('Time period');
+ylabel('Amplitude');
+title('sinc signal');
+
+% Discrete sinc sequence
+t7 = -5:5;
+x7 = sinc(t7);
+subplot(5,2,10); stem(t7,x7);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('sinc sequence');
+
+% Generation of exponential signal
+t8 = 0:1:10;
+x8 = exp(t8);
+subplot(5,2,7); plot(t8,x8);
+xlabel('Time period');
+ylabel('Amplitude');
+title('exponential signal');
+
+% exponential sequence
+t9 = 0:1:10;
+x9 = exp(t9);
+subplot(5,2,8); stem(t9,x9);
+xlabel('No. of samples');
+ylabel('Amplitude');
+title('exponential sequence');
